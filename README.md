@@ -1,1 +1,1 @@
-# privateRepo
+# privateRepo docs correction
